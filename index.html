@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Álbum Finisterra - Mägo de Oz</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1 id="titulo">Álbum: Finisterra</h1>
+    </header>
+
+    <main class="wrap">
+        <section class="card">
+            <div class="caratula-wrap">
+                <img id="caratula" src="" alt="Carátula Finisterra">
+            </div>
+
+            <div class="info">
+                <h2>Banda:</h2>
+                <span id="banda"></span>
+
+                <h2>Álbum:</h2>
+                <span id="nombre"></span>
+
+                <h2>Año de Publicación:</h2>
+                <span id="aniopub"></span>
+
+                <h2>Género:</h2>
+                <span id="genero"></span>
+            </div>
+
+            <div class="controls">
+                <button onclick="mostrarCD1()">Mostrar/Cerrar Canciones CD1</button>
+                <button onclick="mostrarCD2()">Mostrar/Cerrar Canciones CD2</button>
+                <button onclick="cambiarColorTitulos()">Cambiar Color de Títulos</button>
+            </div>
+
+            <div class="lists">
+                <div class="list-block">
+                    <h3>Lista CD1</h3>
+                    <img id="imagen_cd1.jpg" class="thumb oculto" src="" alt="Mini CD1">
+                    <ul id="listaCD1" class="oculto"></ul>
+                </div>
+
+                <div class="list-block">
+                    <h3>Lista CD2</h3>
+                    <img id="imagen_cd2.jpg" class="thumb oculto" src="" alt="Mini CD2">
+                    <ul id="listaCD2" class="oculto"></ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
